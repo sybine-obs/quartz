@@ -175,14 +175,14 @@ plugins:
       position: right
       priority: 50
   - source: "@quartz-community/article-title"
-    enabled: false
+    enabled: true
     layout:
       position: beforeBody
       priority: 10
   - source: "@quartz-community/content-meta"
     enabled: true
     layout:
-      position: afterBody
+      position: beforeBody
       priority: 20
   - source: "@quartz-community/tag-list"
     enabled: false
@@ -207,9 +207,9 @@ plugins:
       priority: 35
       group: toolbar
   - source: "@quartz-community/breadcrumbs"
-    enabled: true
+    enabled: false
     layout:
-      position: afterBody
+      position: beforeBody
       priority: 5
       condition: not-index
   - source: "@quartz-community/comments"
