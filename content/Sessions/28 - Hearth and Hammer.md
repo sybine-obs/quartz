@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: SnowmantleInWinter.png
 ---
 ![[Images/Banners/SnowmantleInWinter.png|page-banner]]

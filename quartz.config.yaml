@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: Teshendale
-  pageTitleSuffix: "Heroes of the Forgotten Dale"
+  pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
@@ -108,6 +108,10 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
+      #Other possible themes: Atlas VTT, Atelier, Azeroth
+      #theme: ttrpg-rathgar-gold
+      #mode: both
+      #themeFonts: false
       theme: its-theme
       mode: both
       variation: ttrpg-wotc
@@ -265,6 +269,19 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
+    enabled: true
+    options:
+      blockLanguage: zoommap
+      inlineBlockHeaderId: ZOOMMAP-DATA
+      maxInlineDataBytes: 0
+      defaultIconKey: pin-red
+    order: 55
+  - source: github:Doghouse-Mike/quartz-photo-view
+    enabled: true
+    options:
+      frontmatterKey: filmstrip
+    order: 60
 layout:
   groups:
     toolbar:

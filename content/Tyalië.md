@@ -4,8 +4,9 @@ aliases: me
 tags: PC
 banner: Tyalië Forest.png
 ---
-
 ![[Images/Banners/Tyalië Forest.png|page-banner]]
+# Tyalië
+## [[QUEST TRACKER|QUEST TRACKER (link)]]
 
 > [!infobox|wikipedia]
 >
@@ -22,9 +23,7 @@ banner: Tyalië Forest.png
 > | **Background** | Sage  |
 > | **Darkvision** | 60 ft |
 > |**Speed**| 30 ft |
-
-## [[QUEST TRACKER|QUEST TRACKER (link)]]
-
+> 
 ## Information
 
 [[Tyalië Nassea Backstory.pdf|Backstory (pdf)]]

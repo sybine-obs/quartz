@@ -44,6 +44,8 @@ Circling further, Aiwë spotted a glint of light on the ridge above the cut and 
 
 On the ridge, they encountered Kresh Two-Tusk, an orc scout of the tribes that had driven Doran from his people to look for less contested lands. Doran was not happy to find the orc here and was understandably hostile at first, but the three managed to come to an agreement with Kresh and his other scouts. They had a young orc held by the wolves, likely to be their next meal. We could take the spoils of the battle if they could recover their youngling. They would try to draw one or more of the wolves away to divide the battleground. 
 
+--------
+
 ![[Images/NPCs/Kresh Two-Tusk.png#edge|lp cover center]]
 
 They agreed, and we prepared to assault the den, taking care to spread out that we would not be caught together in the devastating cold breath of the wolves. As we came within range, Kresh's drums rang out, and the wolves flinched with every beat.

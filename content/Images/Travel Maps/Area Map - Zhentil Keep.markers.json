@@ -25,10 +25,30 @@
     {
       "type": "pin",
       "id": "marker_iv2vnr",
-      "x": 0.22589918268311346,
-      "y": 0.7504300938637164,
+      "x": 0.20484652251555183,
+      "y": 0.7098962370122212,
       "layer": "default",
-      "link": "05 - Exploring White Crag",
+      "link": "14 - Next Steps for Snowmantle",
+      "iconKey": "pinRed",
+      "tooltip": ""
+    },
+    {
+      "type": "pin",
+      "id": "marker_lx5q78",
+      "x": 0.42773620232435305,
+      "y": 0.4229852185575237,
+      "layer": "default",
+      "link": "Sessions/14 - Next Steps for Snowmantle.md",
+      "iconKey": "pinRed",
+      "tooltip": ""
+    },
+    {
+      "type": "pin",
+      "id": "marker_d8n3bf",
+      "x": 0.6554985762583414,
+      "y": 0.704734207475075,
+      "layer": "default",
+      "link": "Quest Tracker",
       "iconKey": "pinRed",
       "tooltip": ""
     }
@@ -55,7 +75,8 @@
   "drawLayers": [],
   "drawings": [],
   "secondScreen": {
-    "showGrids": true
+    "showGrids": true,
+    "markerRevealLayerIds": []
   },
   "textLayers": []
 }

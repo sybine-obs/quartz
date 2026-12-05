@@ -3,6 +3,38 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+/* override Atlas VTT theme header border-bottom to none */
+// h1, h2, h3, h4, h5, h6 {border-bottom: none !important;}
+
+// h1, h2, h3, h4, h5, h6 {
+//   position: relative !important;
+//   display: inline-block !important;
+//   //width: auto;
+// }
+
+// h1::after {
+//   content: "" !important;
+//   position: absolute !important;
+//   left: 0 !important;
+//   bottom: -6px !important;
+//   width: 100% !important;
+//   height: 4px !important;
+//   border-radius: 2px !important;
+//   background: rgba(0, 0, 0, 0) linear-gradient(to right, rgb(161, 17, 17), rgba(0, 0, 0, 0)) repeat scroll 0% 0% / auto padding-box border-box !important;
+// }
+
+// h2::after, h3::after, h4::after, h5::after, h6::after {
+//   content: "" !important;
+//   position: absolute !important;
+//   left: 0 !important;
+//   bottom: -6px !important;
+//   width: 100% !important;
+//   height: 4px !important;
+//   border-radius: 2px !important;
+//   background: rgba(0, 0, 0, 0) linear-gradient(to right, rgb(244, 164, 96), rgba(0, 0, 0, 0)) repeat scroll 0% 0% / auto padding-box border-box !important;
+// }
+
 /* use metadata to pick up on callout color assignments from Obsidian element modifiers */
 /* if changes are made here, check Obsidian snippets - S - My Callouts.css */
 
@@ -20,10 +52,11 @@
     --color: #c14343; //red;
 }
 
+/* background glow for breadcrumbs to make it more visible over banner image */
 .breadcrumb-container {
     position: relative !important;
     z-index:2 !important;
-    text-shadow: 0px 0px 12px white;
+    text-shadow: 0px 0px 12px white !important;
 }
 
 /* Calendarium fix for Span class for better display and less typing */
@@ -52,11 +85,11 @@ p:has(img[alt*="center"]) {
 
 h1 {margin-top: 1rem !important;}
 
-/* ----- banner image variants ----- */
+/* ----- banner image top-justifyc, centering and sizing  ----- */
 
 img[alt*="page-banner"] {
         // position: fixed !important;
-        // object-fit: cover;
+        object-fit: cover !important;
         // top: 0;
         left: 50%;
         right: 50%;
@@ -351,12 +384,5 @@ img[alt*="cover"] {
 .tables-styling-wikipedia tr:last-child,
 .table-wikipedia tr:last-child {
   margin-bottom: 2px;
-}
-
-/*Title Hide/Show*/
-.internal-embed:is([alt~=no-t],
-[alt~=no-title]) .markdown-embed-title,
-.file-embed-title {
-  display: none;
 }
 
