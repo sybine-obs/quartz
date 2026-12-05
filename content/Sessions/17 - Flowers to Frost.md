@@ -58,10 +58,15 @@ I told the others, and we all agreed this was a sign of something afoot. But wha
 ## The storm rolls in
 
 The morning dawned bright and clear, with only a small threat of rain in Phelan's forecasting. It did not stay that way for long. Clouds gathered in the northwest, darker and more foreboding than any we had seen thus far. Heswyn revealed then that he felt a chill and a deep sense that his efforts in the temple had not gone unnoticed. In fact, he had felt this certainty once before as we left the temple roof. The wind immediately began to pick up, bringing with it the bite of cold and the sharp smell of snow and ice.
+
 We mobilized to get the settlers to safe shelter. There was a choice -- the buildings we had repaired, or the temple itself. Despite the settlers' trepidation and distrust of the building itself, we felt it was the most likely to weather what appeared to be an unnatural storm. Supplies were quickly shifted and everyone ushered into the temple. As we took count of who was there, Selene rushed up -- Garren had not returned from the forest.
+
 I could not leave him out there, and prevailed upon the others to assist me in finding him. And only then as heads were counted more carefully was it revealed that Elara Fisher was also missing.
+
 It was a desperate choice, and I fear we may have made the wrong one. But Elara was thought only to be "somewhere to the south, hunting", and Garren was to the east where we had carefully marked the woods for what could be cut. Doran, Phelan and I gathered what we thought was needed as swiftly as we were able, and headed east.
-![[Images/Misc/Raging snowstorm.png#edge|cover circle wmedium center right lp]]
+
+![[Raging snowstorm.png#edge|lp circle right wmedium]]
+
 The storm was worse than I ever imagined. It screamed like a beast. The wind broke branches and threw debris at our backs. It clawed away even the memory of heat. We found Garren, but that was barely half the task. Throwing the half-frozen man on my equine back, we turned into the wind and tried to find our way back.
 
 We fought the storm for what felt like hours, but it couldn't have been that long. Its fury would have been awe-inspiring, had it been natural. But the storm felt ... angry. Violent. It sapped our strength, and as we pressed onwards, I began to fear we would not be able to find the settlement and the safety of the temple again.

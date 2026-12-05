@@ -35,6 +35,10 @@
 //   background: rgba(0, 0, 0, 0) linear-gradient(to right, rgb(244, 164, 96), rgba(0, 0, 0, 0)) repeat scroll 0% 0% / auto padding-box border-box !important;
 // }
 
+aside.left {
+  background-color: rgba(0, 0, 0, 0) !important;
+}
+
 /* Underline for page title only, not all H2s */
 h2.page-title {
   position: relative !important;
@@ -77,8 +81,15 @@ button.pv-open {
 
 /* background glow for breadcrumbs to make it more visible over banner image */
 .breadcrumb-container {
-    position: relative !important;
-    z-index:2 !important;
+    //position: relative !important;
+    z-index:5 !important;
+    //margin-left: 7% !important;
+    text-shadow: 0px 0px 12px white !important;
+}
+.content-meta {
+    //position: relative !important;
+    z-index:5 !important;
+    //margin-left: 7% !important;
     text-shadow: 0px 0px 12px white !important;
 }
 
@@ -119,7 +130,7 @@ img[alt*="page-banner"] {
         right: 50%;
         transform: translate(-50%);
         position: absolute !important;
-        top: -180;
+        top: -110;
         object-position: center 50%;
         //margin-left: -20px;
         overflow: hidden;
@@ -130,7 +141,7 @@ img[alt*="page-banner"] {
         border-top-right-radius: 10px !important;
         mask-image: linear-gradient(to bottom, black 15%, transparent);;
         -webkit-mask-image: linear-gradient(to bottom, black 15%, transparent);;
-        z-index: 0;
+        z-index: 0 !important;
      }
 
 @media all and (max-width: 800px) {

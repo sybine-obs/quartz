@@ -10,7 +10,7 @@ banner: CavePassage.png
 >
 > - [x] GLHF -- don't die
 > - [ ] Cached food back at the old shack - 6lbs from Garren, 12 rations from Dire Wolves
-> - [x] Create three Goliath NPCs
+> - [ ] Create three Goliath NPCs
 
 # Fleeing the Ogre Cave
 
