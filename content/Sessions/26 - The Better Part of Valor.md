@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: CavePassage.png
 ---
 ![[Images/Banners/CavePassage.png|page-banner]]

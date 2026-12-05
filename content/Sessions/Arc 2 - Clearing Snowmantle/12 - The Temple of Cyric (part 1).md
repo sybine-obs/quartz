@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Temple of Cyric.png
 ---
 ![[Images/Banners/Temple of Cyric.png|page-banner]]

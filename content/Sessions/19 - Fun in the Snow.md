@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Singing Dryad.png
 ---
 ![[Images/Banners/Singing Dryad.png|page-banner]]

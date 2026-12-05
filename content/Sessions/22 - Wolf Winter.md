@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: WinterWolf.png
 ---
 ![[Images/Banners/WinterWolf.png|page-banner]]

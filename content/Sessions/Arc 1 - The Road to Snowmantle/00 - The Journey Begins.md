@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Old Skull Inn.png
 ---
 ![[Images/Banners/Old Skull Inn.png|page-banner]]

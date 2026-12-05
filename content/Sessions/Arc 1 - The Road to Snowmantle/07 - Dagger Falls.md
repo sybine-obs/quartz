@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: devils-bridge-bulgaria.jpg
 ---
 ![[Images/Banners/devils-bridge-bulgaria.jpg|page-banner]]

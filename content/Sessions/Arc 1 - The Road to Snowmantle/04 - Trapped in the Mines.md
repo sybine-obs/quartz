@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Orrery.png
 ---
 ![[Images/Banners/Orrery.png|page-banner]]

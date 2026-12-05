@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: EllowynsOak.png
 ---
 ![[EllowynsOak.png|page-banner]]

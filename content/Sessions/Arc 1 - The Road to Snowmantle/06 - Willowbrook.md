@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Willowbrook.png
 ---
 ![[Images/Travel Maps/Willowbrook.png|page-banner]]

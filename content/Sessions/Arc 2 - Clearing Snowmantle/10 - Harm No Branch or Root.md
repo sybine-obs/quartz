@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Swampy Woods.png
 ---
 ![[Images/Banners/Swampy Woods.png|page-banner]]

@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Dagger Hills Lonely Trail.png
 ---
 ![[Images/Travel Maps/Dagger Hills Lonely Trail.png|page-banner]]

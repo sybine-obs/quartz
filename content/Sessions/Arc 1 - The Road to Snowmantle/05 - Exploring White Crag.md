@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: WhiteCrag.jpg
 ---
 ![[Images/Banners/WhiteCrag.jpg|page-banner]]

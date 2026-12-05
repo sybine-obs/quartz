@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: DireWolf.png
 ---
 ![[Images/Banners/DireWolf.png|page-banner]]

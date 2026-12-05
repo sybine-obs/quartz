@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: StandingStones.png
 ---
 ![[Images/Banners/StandingStones.png|page-banner]]

@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Trapped in the Mine.png
 ---
 ![[Images/Battle maps/Trapped in the Mine.png|page-banner]]

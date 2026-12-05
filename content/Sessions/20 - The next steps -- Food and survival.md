@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Snowscape.png
 ---
 ![[Images/Banners/Snowscape.png|page-banner]]

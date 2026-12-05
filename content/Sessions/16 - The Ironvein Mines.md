@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Crystal Cave.png
 ---
 ![[Images/Banners/Crystal Cave.png|page-banner]]

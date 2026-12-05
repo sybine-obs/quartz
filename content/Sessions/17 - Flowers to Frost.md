@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Moonpetal Flowers.png
 ---
 ![[Images/Banners/Moonpetal Flowers.png|page-banner]]

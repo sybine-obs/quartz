@@ -1,6 +1,7 @@
 ---
 publish: true
 tags: session
+filmstrip: true
 banner: Snowstorm.png
 ---
 ![[Images/Banners/Snowstorm.png|page-banner]]
