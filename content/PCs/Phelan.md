@@ -22,7 +22,7 @@ tags:
 > | **Darkvision** | 120 ft (Devil's Sight) |
 > |**Speed**| 30 ft |
 
-## Impressions:
+**Impressions:**
 
 - small (3ft even), so maybe someone to approach first
 - tentative/reserved

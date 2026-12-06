@@ -6,8 +6,6 @@ banner: Tyalië Forest.png
 ---
 ![[Images/Banners/Tyalië Forest.png|page-banner]]
 
-# Quest Tracker
-
 > [!tip|color-red background-yellow]- The Caravan North
 >
 > - [x] Get the caravan to the re-founding site of Teshandale / Snowmantle

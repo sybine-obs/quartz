@@ -20,7 +20,7 @@ tags:
 > | **Darkvision** | 0 ft |
 > |**Speed**| 30 ft |
 
-## Impressions:
+**Impressions:**
 
 - what's under the linen wrap on his shield?
 

@@ -5,7 +5,6 @@ filmstrip: true
 banner: Snowscape.png
 ---
 ![[Images/Banners/Snowscape.png|page-banner]]
-![[Images/Banners/Snowscape.png|page-banner]]
 
 > [!important|color-red background-yellow] Things to remember ...
 > - [ ] Promise of Iron Pigs in the spring to Lord Morn in trade for grain

@@ -108,7 +108,7 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      #Other possible themes: Atlas VTT, Atelier, Azeroth
+      #Other possible themes: Atlas VTT,  (Sangreal is fun), paper-feel, primary-simplified, opus, gallery-marginalia
       theme: Atlas VTT
       mode: both
       themeFonts: false
@@ -272,7 +272,7 @@ plugins:
   - source: github:Doghouse-Mike/quartz-photo-view
     enabled: true
     options:
-      frontmatterKey: filmstrip
+      frontmatterKey: publish
     order: 60
 layout:
   groups:

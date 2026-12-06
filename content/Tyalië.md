@@ -5,7 +5,6 @@ tags: PC
 banner: Tyalië Forest.png
 ---
 ![[Images/Banners/Tyalië Forest.png|page-banner]]
-# Tyalië
 ## [[QUEST TRACKER|QUEST TRACKER (link)]]
 
 > [!infobox|wikipedia]
@@ -24,7 +23,8 @@ banner: Tyalië Forest.png
 > | **Darkvision** | 60 ft |
 > |**Speed**| 30 ft |
 > 
-## Information
+
+ **Information**
 
 [[Tyalië Nassea Backstory.pdf|Backstory (pdf)]]
 From : Evereska, visiting Deepingdale, headed to Shadowdale with brother

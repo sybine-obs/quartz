@@ -20,7 +20,7 @@ tags:
 > | **Darkvision** | 0 ft |
 > |**Speed**| 30 ft |
 
-## Impressions:
+**Impressions:**
 
 - dude is BIG and IMPOSING
   NO LONGER PLAYING after Session 03
