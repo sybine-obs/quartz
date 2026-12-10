@@ -24,7 +24,7 @@ Yarrow
 
 aiwë - Quenya _n._  (small) bird
 
-> [!info|color-red bgcolor-yellow]   Restrained [Condition]
+> [!info|color-red background-yellow]   Restrained [Condition]
 >While you have the Restrained condition, you experience the following effects.
 >**_Speed 0._** Your [Speed](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#Speed) is 0 and can’t increase.
 >**_Attacks Affected._** Attack rolls against you have [Advantage](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#Advantage), and your attack rolls have [Disadvantage](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#Disadvantage).
@@ -159,13 +159,13 @@ aiwë - Quenya _n._  (small) bird
 >- black
 >- plain
 
->[!info|color-red] test
+>[!info|color-red background-red] test (red - bgred)
 
 TIMELINE
 > [!timeline|t-l color-red background-red] **Title** _Subtitle_
 > Left aligned timeline piece
 
-> [!timeline|t-r t-2] **Title** *Subtitle*
+> [!timeline|t-r t-2 color-blue background-blue] **Title** *Subtitle*
 > Right aligned timeline piece
 
 > [!timeline|t-r t-4] **Title** *Subtitle*

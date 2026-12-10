@@ -3,6 +3,9 @@ publish: true
 tags: session
 filmstrip: true
 banner: Snowscape.png
+marker:
+  - coordinates: 3750, 2940
+    mapName: SnowmantleReaches
 ---
 ![[Images/Banners/Snowscape.png|page-banner]]
 

@@ -158,6 +158,14 @@ plugins:
       priority: 50
   - source: "@quartz-community/graph"
     enabled: true
+    options:
+      localGraph: 
+        fontSize: .5
+        showTags: false
+      globalGraph:
+        fontSize: .5
+        repelForce: 3
+        showTags: false
     layout:
       position: right
       priority: 10
@@ -274,6 +282,10 @@ plugins:
     options:
       frontmatterKey: publish
     order: 60
+  # - source: github:vazome/quartz-image-zoom
+  #   enabled: true
+  #   options: {}
+  #   order: 50
 layout:
   groups:
     toolbar:

@@ -3,6 +3,11 @@ publish: true
 tags: session
 filmstrip: true
 banner: DireWolf.png
+marker:
+  - colour: "#f44546"
+    coordinates: 2978, 2340
+    icon: lucide-activity
+    mapName: SnowmantleReaches
 ---
 ![[Images/Banners/DireWolf.png|page-banner]]
 

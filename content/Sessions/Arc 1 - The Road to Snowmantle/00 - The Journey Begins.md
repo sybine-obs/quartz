@@ -3,6 +3,9 @@ publish: true
 tags: session
 filmstrip: true
 banner: Old Skull Inn.png
+marker:
+  - coordinates: 136, 503
+    mapName: Faerun Map
 ---
 ![[Images/Banners/Old Skull Inn.png|page-banner]]
 # Meeting at the Old Skull Inn

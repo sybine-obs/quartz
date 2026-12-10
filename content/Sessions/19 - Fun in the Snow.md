@@ -18,7 +18,10 @@ banner: Singing Dryad.png
 ## A party for Lila
 
 <span style="font-style:italic;font-weight:bold"  data-calendar="Faerun Calendar" data-date="1501-Nightal-29" data-name="Fun in the Snow" data-category="Character Journal">⨳</span>
-![[Images/Banners/Singing Dryad.png]]As we all emerged from our storm shelter into the waning day, it seemed like we would be able to relocate to the Singing Dryad Inn. Lila was barely able to sit still, knowing that her complaint had been heard and that we were all going to do our very best to celebrate her birthday, and surviving the storm. Jerana stood at her side, still looking fragile, but present.
+
+As we all emerged from our storm shelter into the waning day, it seemed like we would be able to relocate to the Singing Dryad Inn. Lila was barely able to sit still, knowing that her complaint had been heard and that we were all going to do our very best to celebrate her birthday, and surviving the storm. Jerana stood at her side, still looking fragile, but present.
+
+![[Singing Dryad.png#edge|lp cover center wmedium]]
 
 A careful patch of blankets stretched over the wide hole in the roof. Mara was able to cook up a plain broth, which was at least filling and better than nothing. There was little left to spice it and nothing for a sweet treat.
 
@@ -40,7 +43,7 @@ Heswyn remained back in the temple, tending to those still sick so that they wil
 
 Phelan started up a happy birthday song, and Bracken was seen to part with her little tart, gifting first one half, and then the rest (minus a tiny bite), to Lila.
 
-![[Images/Misc/Carved wooden horse.png#edge|cover right circle hsmall lp]]I found a quiet place near the fire to work on carving a draft horse to go with Lila's doll. As the light faded from the sky she quietly slipped out, and on her way back to the Temple noticed a figure just to the south of the Singing Dryad -- Garren had made his way to a quiet spot away from everyone else. I joined him in the snow for a moment, and in connecting tried to comfort him in his guilt at surviving.
+![[Images/Misc/Carved wooden horse.png#edge|cover right hsmall lp]]I found a quiet place near the fire to work on carving a draft horse to go with Lila's doll. As the light faded from the sky she quietly slipped out, and on her way back to the Temple noticed a figure just to the south of the Singing Dryad -- Garren had made his way to a quiet spot away from everyone else. I joined him in the snow for a moment, and in connecting tried to comfort him in his guilt at surviving.
 
 ## Figures in the Snow
 

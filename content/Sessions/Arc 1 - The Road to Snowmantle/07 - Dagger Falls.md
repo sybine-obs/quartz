@@ -3,6 +3,7 @@ publish: true
 tags: session
 filmstrip: true
 banner: devils-bridge-bulgaria.jpg
+marker: []
 ---
 ![[Images/Banners/devils-bridge-bulgaria.jpg|page-banner]]
 # After the attack on Willowbrook

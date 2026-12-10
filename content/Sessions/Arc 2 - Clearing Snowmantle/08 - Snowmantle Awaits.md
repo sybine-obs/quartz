@@ -3,6 +3,7 @@ publish: true
 tags: session
 filmstrip: true
 banner: Snowmantle.png
+marker: []
 ---
 ![[Images/Banners/Snowmantle.png|page-banner]]
 # Snowmantle awaits

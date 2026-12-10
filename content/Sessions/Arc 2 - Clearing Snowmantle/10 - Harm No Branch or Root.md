@@ -3,6 +3,10 @@ publish: true
 tags: session
 filmstrip: true
 banner: Swampy Woods.png
+marker:
+  - coordinates: 3090, 1339
+    mapName: SnowmantleReaches
+    colour: "#039c4b"
 ---
 ![[Images/Banners/Swampy Woods.png|page-banner]]
 

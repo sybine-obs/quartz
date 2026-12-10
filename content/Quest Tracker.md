@@ -47,7 +47,7 @@ banner: Tyalië Forest.png
 > - [x] Celebrate surviving!
 > - [ ] Continue repairs
 >   - [ ] Hole in the roof of the Singing Dryad
->   - [ ] Get the forge in order
+>   - [x] Get the forge in order
 > - [ ] Winter survival
 >   - [x] Snowshoes to enable better travel
 >   - [x] Food
@@ -61,10 +61,12 @@ banner: Tyalië Forest.png
 >   - [x] Decide to move forward or return to Snowmantle
 > 	  - [x] Found the Goliaths -- 
 > 	  - [x] Get them out (?!? !!)
-> - [ ] Keep an eye out for signs of Elara and Flinn
+> - [ ] Keep an eye out for signs of Elara and Flnn
+> 	- [x] Signs of Finn (found by the Mirror Tarn)
+> 	- [ ] Signs of Elara
 > - [ ] Iron for trading in the spring
 > 	- [ ] Get the quarry up and running
-> 	- [ ] Set up the forge for refining ore
+> 	- [x] Set up the forge for refining ore
 
 > [!tip|color-red background-yellow] Other Quests
 >

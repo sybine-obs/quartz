@@ -45,7 +45,8 @@ banner: Heirs of the Forgotten Dale.png
 > |  November 10 | [[26 - The Better Part of Valor]]             | 20-21 Hammer      |
 > |  November 17 | [[27 - The Sound of Silence]]                 | 22-29 Hammer      |
 > |   December 1 | [[28 - Hearth and Hammer]]                         | 30 Hammer / Midwinter |
-> |              | [[29 - Next Session]] |                   |
+> | December 8 | [[29 - Plans and Progress]] | 4-30 Alturiak |
+> | | [[30 - Next Session]] | |
 > 
 
 

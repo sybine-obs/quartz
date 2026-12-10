@@ -3,6 +3,10 @@ publish: true
 tags: session
 filmstrip: true
 banner: Crystal Cave.png
+marker:
+  - coordinates: 3086, 2935
+    mapName: SnowmantleReaches
+    colour: "#039c4b"
 ---
 ![[Images/Banners/Crystal Cave.png|page-banner]]
 

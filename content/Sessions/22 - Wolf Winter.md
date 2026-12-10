@@ -30,7 +30,7 @@ The orcs descend from where they had held off the fourth wolf -- long enough tha
 
 Berrus followed closely on the orcs' heels, but ran only into hostility (and nearly into the sharp end of their spears). Always looking for the balanced path forward, he tried to leave the path of cooperation open in the future, but the orcs did not seem likely to accept in any way, and the attempted provoked Doran's ire.
 
-> [!Quote| background-yellow color-red] Berrus and Doran
+> [!alert| background-yellow color-red] Berrus and Doran
 > *"They are killing my people. They are driving us out of our home. And you want to ally with them?"*
 > *"There's always a first step."*
 

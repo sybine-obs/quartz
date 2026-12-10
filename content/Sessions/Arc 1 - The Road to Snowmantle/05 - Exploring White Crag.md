@@ -3,6 +3,7 @@ publish: true
 tags: session
 filmstrip: true
 banner: WhiteCrag.jpg
+marker: []
 ---
 ![[Images/Banners/WhiteCrag.jpg|page-banner]]
 # Exploring White Crag
