@@ -1,6 +1,3 @@
-@use "../base.scss";
-@use "../variables.scss" as *;
-
 /*Callout Positioning*/
 :not(.is-live-preview) .callout:is([data-callout-metadata~="p+l"],
 [data-callout-metadata~=left]) {
