@@ -15,12 +15,12 @@ views:
     mapName: SnowmantleReaches
     image: Images/Misc/SnowmantleReaches.png
     height: 470
-    minZoom: -3.5
-    maxZoom: 3
-    defaultZoom: -2
+    minZoom: -5
+    maxZoom: 0
+    defaultZoom: -3.6
     zoomDelta: 0.5
     scale: "1"
     unit: mi
-    center: 2750, 2000
+    center: 3679, 1964
 
 ```

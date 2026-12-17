@@ -13,5 +13,5 @@ banner: Snowscape.png
 
 ## Current thread
 
-<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-ches-01" data-name="Next Session" data-category="Character Journal">⨳</span>
+<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Ches-30" data-name="Next Session" data-category="Character Journal">⨳</span>
 

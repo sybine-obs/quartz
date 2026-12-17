@@ -4,9 +4,10 @@ tags: session
 filmstrip: true
 banner: Swampy Woods.png
 marker:
-  - coordinates: 3090, 1339
+  - colour: "#039c4b"
+    coordinates: 3090, 1339
+    icon: lucide-house
     mapName: SnowmantleReaches
-    colour: "#039c4b"
 ---
 ![[Images/Banners/Swampy Woods.png|page-banner]]
 

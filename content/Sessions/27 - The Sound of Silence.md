@@ -5,6 +5,7 @@ filmstrip: true
 banner: Snowscape.png
 marker:
   - coordinates: 3750, 2940
+    icon: lucide-info
     mapName: SnowmantleReaches
 ---
 ![[Images/Banners/Snowscape.png|page-banner]]

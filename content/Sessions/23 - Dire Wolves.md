@@ -6,7 +6,7 @@ banner: DireWolf.png
 marker:
   - colour: "#f44546"
     coordinates: 2978, 2340
-    icon: lucide-activity
+    icon: lucide-swords
     mapName: SnowmantleReaches
 ---
 ![[Images/Banners/DireWolf.png|page-banner]]

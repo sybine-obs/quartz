@@ -4,9 +4,10 @@ tags: session
 filmstrip: true
 banner: Crystal Cave.png
 marker:
-  - coordinates: 3086, 2935
+  - colour: "#039c4b"
+    coordinates: 3086, 2935
+    icon: lucide-house
     mapName: SnowmantleReaches
-    colour: "#039c4b"
 ---
 ![[Images/Banners/Crystal Cave.png|page-banner]]
 

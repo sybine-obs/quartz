@@ -6,7 +6,7 @@ banner: CavePassage.png
 marker:
   - colour: "#f44546"
     coordinates: 3882, 2743
-    icon: lucide-activity
+    icon: lucide-swords
     mapName: SnowmantleReaches
 ---
 ![[Images/Banners/CavePassage.png|page-banner]]

@@ -4,9 +4,10 @@ tags: session
 filmstrip: true
 banner: SnowmantleInWinter.png
 marker:
-  - coordinates: 2738, 1939
+  - colour: "#039c4b"
+    coordinates: 2738, 1939
+    icon: lucide-house-heart
     mapName: SnowmantleReaches
-    colour: "#039c4b"
 ---
 ![[Images/Banners/SnowmantleInWinter.png|page-banner]]
 
@@ -70,7 +71,7 @@ And over time they find signs of Finn and Elara's passage and get the lay of the
 - (C1) a ring of stones with abjuration magic that repels undead
 	- Tyalië and Phelan are too taken with the stone circle, but Garren finds a scrap of Finn's cloak tied atop one of the stones, and a bloodstain on the moss, as well as more manticore spines
 	- Tyalië is unable to locate the manticore (can't find monstrosity with Find Animals) and Finn's arrows are not within range of a Locate Object spell
-- (D1) The Mirror Tarn
+- (E1) The Mirror Tarn
 	- Big frozen lake with clear, glassy ice
 	- Finn Quickfletch, missing the lower part of one leg, is unconscious in a lean-to
 	- Something magical about the lake (divination magic) that produces a vision of elves on the far shore with two wolves at their feet
@@ -107,13 +108,14 @@ Elara Birchwood starts weaving the first banner.
 Old Thom carves seven little figures that sit on the mantle -- the party members and Brendor.
 Uthric and Brask are trying to get the center beam up, and cannot come to an agreement, nearly coming to blows over the heated discussion. Hank steps in and with illusions, shows them just how things should come together, and in that manner of illusion and eloquence, convinces both that they were wrong in their understanding and they come together over that to finish the framework of the longhouse.
 
-*Crafted Item: TBD next week*
+*Crafted Item: displacer beast cloak*
 
 ## Berrus
 Old Thom comes to Berrus as he is working with the kids and suggests that they need to keep a chronicle of the re-founding of Snowmantle. Both agree it's a great idea, but when pressed, Old Thom admits he can't write it as he does not know how. Learning to write in the school will make that happen.
 Lila approaches and wants to help. Berrus recruits her to write out a watch schedule (complete with secret codes, Lila offers).
 The children gather with enthusiasm to learn to read and continue to participate in learning combat techniques ("self defense") as well. They work on signaling plans, ways to communicate warnings. Rathor Vayne suggests lanterns to send a lighted signal. Together they have a solid start on watches for the north and east sides of town.
+*Watch on the east and north*
 
 *Personal Task: deferred to next week*
 
-[[30 - Next Session]]
+[[30 - Improvements and Resolution]]
