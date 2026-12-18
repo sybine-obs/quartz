@@ -46,7 +46,7 @@ banner: Heirs of the Forgotten Dale.png
 > |  November 17 | [[27 - The Sound of Silence]]                 | 22-29 Hammer      |
 > |   December 1 | [[28 - Hearth and Hammer]]                         | 30 Hammer / Midwinter |
 > | December 8 | [[29 - Plans and Progress]] | 4-30 Alturiak |
-> | | [[30 - Improvements and Resolution]] | |
-> 
+> | December 15 | [[30 - Improvements and Resolution]] | 1-20 Ches |
+> | | [[Next Session]] | |
 
 

@@ -47,7 +47,7 @@ Each player can choose one town goal and one personal goal to work on over the n
 > [!abstract|color-red background-yellow] Hank
 > ![[Town Task - Longhouse.png#edge|lp cover htiny right]] <u>Plans</u>:
 > **Town:** Long Hall
-> **Personal:** Crafted Item (TBD based on materials available)
+> **Personal:** Crafted Item (displacer cloak)
 
 ## Tyalië and Phelan
 Build an Ice House and Smoke House
@@ -108,7 +108,7 @@ Elara Birchwood starts weaving the first banner.
 Old Thom carves seven little figures that sit on the mantle -- the party members and Brendor.
 Uthric and Brask are trying to get the center beam up, and cannot come to an agreement, nearly coming to blows over the heated discussion. Hank steps in and with illusions, shows them just how things should come together, and in that manner of illusion and eloquence, convinces both that they were wrong in their understanding and they come together over that to finish the framework of the longhouse.
 
-*Crafted Item: displacer beast cloak*
+*Crafted Item: displacer beast cloak* - rolled a success, finished 2 of 4 steps of crafting
 
 ## Berrus
 Old Thom comes to Berrus as he is working with the kids and suggests that they need to keep a chronicle of the re-founding of Snowmantle. Both agree it's a great idea, but when pressed, Old Thom admits he can't write it as he does not know how. Learning to write in the school will make that happen.
