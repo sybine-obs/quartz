@@ -35,7 +35,7 @@ banner: Heirs of the Forgotten Dale.png
 
 - [[CyLynk's Homebrew Rules.pdf]]
 - [[Hexcrawl Rules Guide.pdf]]
-- [[settlers_full.pdf]]
+- [[npcs_player_handout.pdf]]
 - [[Durin_Crafting_Guide.pdf]]
 
 # External Links

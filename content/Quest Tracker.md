@@ -48,13 +48,13 @@ banner: Tyalië Forest.png
 > - [ ] Continue repairs
 >   - [ ] Hole in the roof of the Singing Dryad
 >   - [x] Get the forge in order
-> - [ ] Winter survival
+> - [x] Winter survival
 >   - [x] Snowshoes to enable better travel
 >   - [x] Food
 >     - [x] Clear out the Winter Wolves
 >     - [x] Find more sources of food
->   - [ ] Wood for fires
-> - [ ] Goliaths to the Northeast
+>   - [x] Wood for fires
+> - [x] Goliaths to the Northeast
 >   - [x] Food on the way
 >     - [x] Foraging
 >     - [x] Dire Wolves
@@ -64,8 +64,8 @@ banner: Tyalië Forest.png
 > - [ ] Keep an eye out for signs of Elara and Flnn
 > 	- [x] Signs of Finn (found by the Mirror Tarn)
 > 	- [ ] Signs of Elara
-> - [ ] Iron for trading in the spring
-> 	- [ ] Get the quarry up and running
+> - [x] Iron for trading in the spring
+> 	- [x] Get the quarry up and running
 > 	- [x] Set up the forge for refining ore
 
 > [!tip|color-red background-yellow] Other Quests
