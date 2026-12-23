@@ -1,6 +1,6 @@
 ---
 publish: true
-title: Formatting Information
+title: Faeluck
 banner: Heirs of the Forgotten Dale.png
 ---
 # Faerieluck / Feyluck
@@ -18,7 +18,7 @@ Players MUST consent to being pranked prior to initiating (beginning of the sess
 
 - When the prank is going to occur, roll Deception against the opposing player's Passive Insight for them to get a "feel" that something is going on. Recruiting an NPC to help with distracting the target will grant a +5 to the prankster's roll
 	- On a success, the prankster will roll with advantage on the prank
-	- On a failure greater than 10, the prankster will give something away and roll further checks at disadvantage
+	- On a failure, the prankster will give something away and roll further checks at disadvantage as the target is now alert
 - To pull off the prank, the roll is opposed. Roll again, paring Deception/Insight or Slight of Hand/Perception
 - Failure/success is determined in spans of 5
 	- Success
