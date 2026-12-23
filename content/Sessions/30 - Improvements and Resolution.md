@@ -45,5 +45,5 @@ Turning towards where the manticore had landed, we passed through a field of its
 
 We approached carefully, climbing to where it perched with the intent of surprising it with our attack. We should not have been so confident of our ability to do so, as the bluff gave way beneath me and Hank and we fell with a clatter, alerting the monster of our presence. And with that, we did our best to face it to do battle.
 
-[[Next Session]]
+[[31 - Manticore]]
 
